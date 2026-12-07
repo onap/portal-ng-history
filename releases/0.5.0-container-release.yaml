@@ -1,0 +1,9 @@
+---
+distribution_type: container
+container_release_tag: 0.5.0
+project: portal-ng/history
+log_dir: portal-ng-history-docker-merge-master/271/
+ref: baa45f74af1924151ee2c01257342f04d8dce477
+containers:
+    - name: portal-ng/history
+      version: 0.5.0-20261204T2220
